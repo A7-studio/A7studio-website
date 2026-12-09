@@ -1,0 +1,16 @@
+# 0019. One positioning line
+
+**Date**: 2026-12-09
+**Status**: Accepted
+
+## Summary
+
+The site, the LinkedIn banner and Samuel's profiles say the same thing: a full-stack engineer (payments, mobile, web) building applied AI, meaning agents that do real work and the evaluations that check them. This replaces the "AI-powered apps. Built." headline (specs 0008 and 0010).
+
+## Requirements
+
+- **AC-1**: the hero headline reads "Full-stack apps. Tested AI."; the intro states 7+ years and the proof companies, and says applied AI is being built now, not already mastered.
+- **AC-2**: page title, description, share text, job title and footer match.
+- **AC-3**: years are written as "7+" (professional project work since 2019), confirmed by Samuel.
+- **AC-4**: the Lab no longer says Samuel is applying for senior roles.
+- **AC-5**: no tool names above the proof sections (spec 0016) and no "AI expert" wording.

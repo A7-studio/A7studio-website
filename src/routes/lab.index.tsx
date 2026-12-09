@@ -63,7 +63,7 @@ function LabIndexPage() {
           <div className="section-header">
             <span className="section-tag">Learning</span>
             <h2 className="section-title">What I am learning.</h2>
-            <p className="section-lead">I am applying for senior roles while I build jobmigo and sharpen the fundamentals.</p>
+            <p className="section-lead">I am building jobmigo to learn agents and AI evaluation end to end, and sharpening the fundamentals.</p>
           </div>
 
           <div className="now-grid now-grid-three">

@@ -19,25 +19,25 @@ import { featuredStories, workItems } from '#/content/work'
 export const Route = createFileRoute('/')({
   head: () => ({
     meta: [
-      { title: 'Samuel Gichu | AI-powered apps for founders and teams' },
+      { title: 'Samuel Gichu | Full-stack engineer building applied AI' },
       {
         name: 'description',
         content:
-          'Bring an idea or a slow manual task. Samuel Gichu turns it into an AI-powered app or SaaS product, and you approve every step before it goes live. Available for freelance projects and roles.',
+          'Samuel Gichu is a full-stack engineer with 7+ years in payments, mobile and web, now building applied AI: agents and the evaluations that check them. Available for client projects and roles.',
       },
       { name: 'author', content: 'Samuel Gichu' },
       {
         name: 'keywords',
         content:
-          'Samuel Gichu, A7Studio, Full-Stack Engineer, AI-powered apps, SaaS applications, React Native, React, Next.js, TypeScript, Python, FastAPI, NestJS, Flutter, Mobile Engineer, Fintech, AI Products, Payments, Stripe Connect, M-Pesa, Nairobi Kenya, Remote Engineer',
+          'Samuel Gichu, A7Studio, Full-Stack Engineer, Applied AI, AI agents, AI evaluation, SaaS applications, React Native, React, Next.js, TypeScript, Python, FastAPI, NestJS, Flutter, Mobile Engineer, Fintech, AI Products, Payments, Stripe Connect, M-Pesa, Nairobi Kenya, Remote Engineer',
       },
       { name: 'robots', content: 'index, follow' },
       { property: 'og:type', content: 'website' },
       { property: 'og:site_name', content: 'A7Studio' },
-      { property: 'og:title', content: 'Samuel Gichu | AI-powered apps for founders and teams' },
+      { property: 'og:title', content: 'Samuel Gichu | Full-stack engineer building applied AI' },
       {
         property: 'og:description',
-        content: 'I build AI-powered apps and SaaS applications for founders and teams, from the first idea to something people use.',
+        content: 'I build full-stack apps for founders and teams: payments, mobile and web. Now building applied AI, with agents that do real work and evaluations that check them.',
       },
       { property: 'og:url', content: 'https://a7studio.dev/' },
       { property: 'og:locale', content: 'en_US' },
@@ -46,7 +46,7 @@ export const Route = createFileRoute('/')({
       { name: 'twitter:title', content: 'A7Studio.dev — Samuel Gichu' },
       {
         name: 'twitter:description',
-        content: 'I build AI-powered apps and SaaS applications for founders and teams, from the first idea to something people use.',
+        content: 'I build full-stack apps for founders and teams: payments, mobile and web. Now building applied AI, with agents that do real work and evaluations that check them.',
       },
     ],
     links: [{ rel: 'canonical', href: 'https://a7studio.dev/' }],
@@ -57,7 +57,7 @@ export const Route = createFileRoute('/')({
           '@context': 'https://schema.org',
           '@type': 'Person',
           name: 'Samuel Gichu',
-          jobTitle: 'Full-Stack & Flutter Engineer',
+          jobTitle: 'Full-Stack Engineer',
           url: 'https://a7studio.dev/',
           sameAs: [LINKEDIN, GITHUB],
         }),
@@ -88,7 +88,7 @@ const BRIEF_DEMO = [
   { label: 'First version by:', value: 'end of next quarter' },
 ]
 
-const HERO_WORDS = ['AI-powered apps', 'SaaS applications', 'mobile apps', 'payment systems', 'web platforms']
+const HERO_WORDS = ['full-stack apps', 'SaaS applications', 'payment systems', 'mobile apps', 'applied AI features']
 
 const IDEA_BRIEF =
   'Hi%20Samuel%2C%0A%0AThe%20idea%3A%20%0AWho%20it%20is%20for%3A%20%0AWhat%20exists%20today%3A%20%0AWhen%20I%20need%20a%20first%20version%3A%20%0A'
@@ -224,13 +224,13 @@ function HomePage() {
                 </div>
 
                 <h1 id="hero-title" className="hero-title hero-display">
-                  AI-powered apps. <span className="hero-display-accent">Built.</span>
+                  Full-stack apps. <span className="hero-display-accent">Tested AI.</span>
                 </h1>
 
                 <p className="hero-pitch">
                   I build{' '}
                   <span className="hero-rotator">
-                    <span className="sr-only">AI-powered apps</span>
+                    <span className="sr-only">full-stack apps</span>
                     <span className="hero-rotator-words" aria-hidden="true">
                       {HERO_WORDS.map((word, i) => (
                         <span key={word} className={`hero-rotator-word text-accent${i === heroWord ? ' is-active' : ''}`}>
@@ -243,10 +243,9 @@ function HomePage() {
                 </p>
 
                 <p className="hero-subhead">
-                  Bring me an idea, or a slow manual task that costs you time. I turn it into an app or SaaS product your
-                  customers or team can use. You approve the plan before anything is built, you watch it come together, and nothing goes live
-                  without your approval. I'm Samuel Gichu, and for 6+ years I have shipped payments, mobile and web products
-                  for companies like Boya, Alvin, mb96 and SYNTAX.
+                  I'm Samuel Gichu, a full-stack engineer with 7+ years in payments, mobile and web, for companies like
+                  Boya, Alvin, mb96 and SYNTAX. Now I'm building applied AI: agents that do real work, and the evaluations
+                  that check them. Bring me an idea or a slow manual task, and you approve every step before it goes live.
                 </p>
 
                 <div className="hero-actions">
@@ -618,7 +617,7 @@ function HomePage() {
             <span className="brand-mark">
               A7<span className="brand-dot">.</span>Studio
             </span>
-            <p className="footer-desc">Samuel Gichu. AI-powered apps and SaaS for founders and teams.</p>
+            <p className="footer-desc">Samuel Gichu. Full-stack apps, now with applied AI.</p>
           </div>
 
           <div className="footer-right">
