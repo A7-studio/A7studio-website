@@ -81,8 +81,6 @@ const homeText = [homeHtml, workIndexHtml, experienceHtml, ...storyHtml].join('\
 // On 2026-11-24 Samuel confirmed the figures in his candidate profile; each is allowed only as its exact phrase.
 const allowedFigures = [
   /raised velocity by 35%/g,
-  /cut production bugs by 60%/g,
-  /cutting production bugs by 60%/g,
   /raising team velocity by 35%/g,
   /by about 40%/g,
   /about 85% automated test coverage/g,

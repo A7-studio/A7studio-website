@@ -32,7 +32,7 @@ export const offerFilters: { id: OfferKind | 'all'; label: string }[] = [
 /** For recruiters: shown lower on the page, next to the experience timeline. */
 export const hiring = {
   title: 'Full-time, hybrid or remote role',
-  body: 'An engineer for payments, mobile, web or applied AI work, in Kenya or remote and open to Kenya.',
+  body: 'An engineer for payments, mobile, web or AI-powered work, in Kenya or remote and open to Kenya.',
 }
 
 export const offers: Offer[] = [
@@ -43,7 +43,7 @@ export const offers: Offer[] = [
     title: 'An AI-powered first version',
     label: 'New',
     lines: [
-      'Your idea as a working app people can try. The AI answers from your own information, and its answers are tested before they reach anyone.',
+      'Your idea as a working app people can try, with AI features built around what your business needs.',
       'I am building jobmigo this way.',
     ],
     proof: [{ label: 'jobmigo', href: '/jobmigo' }],

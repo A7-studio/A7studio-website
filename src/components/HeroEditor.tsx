@@ -16,7 +16,7 @@ const CODE: { text: string; tone?: 'comment' }[] = [
   { text: '})' },
 ]
 
-const TERMINAL = ['$ pnpm test:eval', '✓ 4 evaluation tests passed', '$ pnpm deploy --preview', '✓ preview is live']
+const TERMINAL = ['$ pnpm test', '✓ 4 tests passed', '$ pnpm deploy --preview', '✓ preview is live']
 
 const TOTAL = CODE.reduce((sum, line) => sum + line.text.length + 1, 0)
 

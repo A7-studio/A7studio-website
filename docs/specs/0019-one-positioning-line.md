@@ -14,3 +14,7 @@ The site, the LinkedIn banner and Samuel's profiles say the same thing: a full-s
 - **AC-3**: years are written as "7+" (professional project work since 2019), confirmed by Samuel.
 - **AC-4**: the Lab no longer says Samuel is applying for senior roles.
 - **AC-5**: no tool names above the proof sections (spec 0016) and no "AI expert" wording.
+
+## Amendment, 2026-12-10
+
+Samuel narrowed the claims to what they can defend in an interview, matching their LinkedIn: the headline is "Full-stack apps. Now with AI.", Jobmigo is "in development", and the site no longer claims agents, evaluations, RAG or AI "tested before anyone relies on it". The BeatBnk 60% bug figure was removed everywhere and is banned again by `check:static`. This replaces AC-1.

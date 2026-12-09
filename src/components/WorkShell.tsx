@@ -79,7 +79,7 @@ export function WorkShell({ children }: { children: ReactNode }) {
               A7<span className="brand-dot">.</span>Studio
             </span>
             <p className="footer-desc">
-              Samuel Gichu. Full-stack apps, now with applied AI.
+              Samuel Gichu. Full-stack web, mobile and AI-powered apps.
             </p>
           </div>
           <div className="footer-right">

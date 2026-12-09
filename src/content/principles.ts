@@ -29,7 +29,7 @@ export const principles: Principle[] = [
   {
     id: 'testing',
     title: 'Catch problems before users do',
-    line: 'At BeatBnk, automated testing raised velocity by 35% and cut production bugs by 60%.',
+    line: 'At BeatBnk, automated testing raised velocity by 35%.',
     proof: { label: 'BeatBnk', href: '/work/beatbnk' },
   },
 ]

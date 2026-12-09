@@ -46,7 +46,7 @@ export const experience: Experience[] = [
     kind: 'employer',
     note: 'Company closed',
     summary: [
-      'Introduced automated testing and CI/CD, raising team velocity by 35% and cutting production bugs by 60%.',
+      'Introduced automated testing and CI/CD, raising team velocity by 35%.',
       'Brought Claude Code, Cursor and MCP servers into daily work, cutting development time by about 40%.',
       'Mentored engineers on Flutter architecture and set engineering standards for the mobile codebase.',
       'The company has closed and the app is no longer on the Play Store.',
