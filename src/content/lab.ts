@@ -79,10 +79,10 @@ export const entries: LabEntry[] = [
     features: [
       'Upload a CV and build a profile from it.',
       'See how well each job fits that profile, and why.',
-      'Answers are based on your CV and the job post.',
-      'The AI is tested before any change reaches you.',
+      'Base each answer on your CV and the job post.',
+      'Check what the AI says against your profile.',
     ],
-    statusNote: 'Working today: CV upload, AI job scoring based on your CV and the job post, and the tests that check it. Not yet in production.',
+    statusNote: 'In development. Not yet live.',
     tags: ['AI', 'Job search', 'TanStack Start', 'FastAPI', 'PostgreSQL'],
     path: '/jobmigo',
     repo: 'https://github.com/A7-studio/jobmigo',
@@ -105,7 +105,7 @@ export const entries: LabEntry[] = [
       {
         date: '2026-11-24',
         title: 'Where it stands',
-        body: 'Working: CV upload, LLM job evaluation, retrieval (RAG) and evaluation tests. Not yet in production. I will update this when it is deployed.',
+        body: 'In development and not yet live. I will update this when it is deployed.',
       },
     ],
   },

@@ -81,8 +81,6 @@ const homeText = [homeHtml, workIndexHtml, experienceHtml, ...storyHtml].join('\
 // On 2026-11-24 Samuel confirmed the figures in his candidate profile; each is allowed only as its exact phrase.
 const allowedFigures = [
   /raised velocity by 35%/g,
-  /cut production bugs by 60%/g,
-  /cutting production bugs by 60%/g,
   /raising team velocity by 35%/g,
   /by about 40%/g,
   /about 85% automated test coverage/g,
@@ -104,7 +102,7 @@ for (const banned of [/AI (?:expert|specialist|guru)/i, /\bAI Engineer\b/, /\b(?
   assert.ok(!banned.test(wordingText), `Pages contain wording the spec forbids: ${banned}`)
 }
 assert.match(homeHtml, /application\/ld\+json/, 'Home page has no structured data')
-assert.match(homeHtml, /"jobTitle":"Full-Stack & Flutter Engineer"/, 'Structured data is missing the job title')
+assert.match(homeHtml, /"jobTitle":"Full-Stack Engineer"/, 'Structured data is missing the job title')
 assert.match(homeHtml, /An AI-powered first version/, 'Home page is missing the build types')
 assert.match(homeHtml, /Tell me about your idea/, 'Home page is missing the idea action (spec 0008)')
 assert.ok(!/\bAI agency\b/i.test(homeHtml), 'No agency claim until stage three')
