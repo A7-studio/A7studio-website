@@ -39,12 +39,12 @@ export const offers: Offer[] = [
   {
     id: 'ai-app',
     kinds: ['ai'],
-    status: 'Building',
+    status: 'Shipped',
     title: 'An AI-powered first version',
     label: 'New',
     lines: [
       'Your idea as a working app people can try, with AI features built around what your business needs.',
-      'I am building jobmigo this way.',
+      'I built Jobmigo this way, and it is live.',
     ],
     proof: [{ label: 'jobmigo', href: '/jobmigo' }],
   },

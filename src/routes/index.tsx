@@ -4,6 +4,7 @@ import { Link, createFileRoute } from '@tanstack/react-router'
 import { usePageMotion, useRotatingIndex } from '#/components/Motion'
 import { BuildRoom } from '#/components/BuildRoom'
 import { HeroEditor } from '#/components/HeroEditor'
+import { LabCover } from '#/components/LabParts'
 import { MenuToggle, MobileDrawer, useMobileMenu } from '#/components/MobileMenu'
 import { SpaceBackground } from '#/components/SpaceBackground'
 import { useTheme } from '#/components/useTheme'
@@ -244,7 +245,7 @@ function HomePage() {
 
                 <p className="hero-subhead">
                   I'm Samuel Gichu, a full-stack engineer with 7+ years building web and mobile products for companies like
-                  Boya, Alvin, mb96 and SYNTAX. Now I'm building Jobmigo, an AI job-application assistant. Bring me an idea
+                  Boya, Alvin, mb96 and SYNTAX. I also built and launched Jobmigo, an AI job assistant, at usejobmigo.com. Bring me an idea
                   or a slow manual task, and you approve every step before it goes live.
                 </p>
 
@@ -391,9 +392,9 @@ function HomePage() {
             <div className="section-header reveal">
               <span className="section-tag">Case study · {caseStudy.status}</span>
               <h2 id="products-title" className="section-title">
-                What I am building.
+                What I built.
               </h2>
-              <p className="section-lead">{caseStudy.name}: {caseStudy.tagline.replace(/\.$/, '')}. An example of what an AI-powered first version looks like.</p>
+              <p className="section-lead">{caseStudy.name}: {caseStudy.tagline.replace(/\.$/, '')}. An example of an AI-powered first version, live and free to try.</p>
             </div>
 
             <div className="case-study">
@@ -421,31 +422,37 @@ function HomePage() {
                   </a>
                 </p>
               </div>
+              {caseStudy.status === 'Live' && caseStudy.cover ? (
+                <a className="case-study-cover" href={caseStudy.url ?? entryHref(caseStudy)} target="_blank" rel="noopener noreferrer" aria-label={`Open ${caseStudy.name}, live at ${caseStudy.url}`}>
+                  <LabCover entry={caseStudy} />
+                </a>
+              ) : (
               <div className="mock-panel" role="img" aria-label={`A drawing of what ${caseStudy.name} does today: each step is marked building or next.`}>
-                <div className="mock-panel-bar" aria-hidden="true">
-                  <span className="mock-dots">
-                    <span />
-                    <span />
-                    <span />
-                  </span>
-                  <span>{caseStudy.name} · what it does</span>
-                </div>
-                <ul className="mock-rows" aria-hidden="true">
-                  {(caseStudy.features ?? []).map((feature, i) => (
-                    <li className="mock-row reveal" key={feature}>
-                      <span className="mock-index">{String(i + 1).padStart(2, '0')}</span>
-                      <span className="mock-text">{feature.replace(/\.$/, '')}</span>
-                      <span className="mock-state">building</span>
+                  <div className="mock-panel-bar" aria-hidden="true">
+                    <span className="mock-dots">
+                      <span />
+                      <span />
+                      <span />
+                    </span>
+                    <span>{caseStudy.name} · what it does</span>
+                  </div>
+                  <ul className="mock-rows" aria-hidden="true">
+                    {(caseStudy.features ?? []).map((feature, i) => (
+                      <li className="mock-row reveal" key={feature}>
+                        <span className="mock-index">{String(i + 1).padStart(2, '0')}</span>
+                        <span className="mock-text">{feature.replace(/\.$/, '')}</span>
+                        <span className="mock-state">building</span>
+                      </li>
+                    ))}
+                    <li className="mock-row is-next reveal">
+                      <span className="mock-index">{String((caseStudy.features?.length ?? 0) + 1).padStart(2, '0')}</span>
+                      <span className="mock-text">Production deploy</span>
+                      <span className="mock-state">next</span>
                     </li>
-                  ))}
-                  <li className="mock-row is-next reveal">
-                    <span className="mock-index">{String((caseStudy.features?.length ?? 0) + 1).padStart(2, '0')}</span>
-                    <span className="mock-text">Production deploy</span>
-                    <span className="mock-state">next</span>
-                  </li>
-                </ul>
-                <p className="mock-caption" aria-hidden="true">Illustration of what I am building, not a screenshot.</p>
-              </div>
+                  </ul>
+                  <p className="mock-caption" aria-hidden="true">Illustration of what I am building, not a screenshot.</p>
+                </div>
+              )}
             </div>
           </section>
         )}

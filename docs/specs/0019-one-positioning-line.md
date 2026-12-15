@@ -18,3 +18,7 @@ The site, the LinkedIn banner and Samuel's profiles say the same thing: a full-s
 ## Amendment, 2026-12-10
 
 Samuel narrowed the claims to what they can defend in an interview, matching their LinkedIn: the headline is "Full-stack apps. Now with AI.", Jobmigo is "in development", and the site no longer claims agents, evaluations, RAG or AI "tested before anyone relies on it". The BeatBnk 60% bug figure was removed everywhere and is banned again by `check:static`. This replaces AC-1.
+
+## Amendment, 2026-12-15: Jobmigo is live
+
+Jobmigo launched at https://usejobmigo.com. The Lab entry is now "Live" with an "Open jobmigo" button, a fresh screenshot of the live homepage (a made-up sample job only), and features taken from the live page. The home case study shows that screenshot instead of the drawn panel and is titled "What I built." The hero intro says "I also built and launched Jobmigo". Pricing, user numbers and results are deliberately not claimed.
