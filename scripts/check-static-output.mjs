@@ -27,7 +27,7 @@ const expectedSections = [
   'Where I have worked',
   'What I owned, and where.',
   'What I am learning.',
-  'What I am building.',
+  'What I built.',
   'Build with me',
   'Contact',
 ]
