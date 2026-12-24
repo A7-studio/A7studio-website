@@ -16,6 +16,7 @@ const config = defineConfig({
       pages: [
         { path: '/work' },
         { path: '/experience' },
+        { path: '/automations' },
         ...storySlugs.map((slug) => ({ path: `/work/${slug}` })),
         // The Lab is prerendered only once an entry is published (spec 0005).
         ...(hasLab

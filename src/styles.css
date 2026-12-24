@@ -4754,3 +4754,99 @@ html { scroll-padding-top: 6rem; }
 .nowrap { white-space: nowrap; }
 
 .contact-availability { margin-top: 0.75rem; }
+
+/* ─── BUSINESS AUTOMATIONS PAGE (spec 0020) ───────────────────────── */
+.auto-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0 1rem; }
+
+.auto-heading {
+  margin: 3rem 0 0.75rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  color: var(--color-ink);
+}
+
+.auto-lead { margin-bottom: 1.25rem; }
+
+.auto-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+
+.auto-card {
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  background: var(--color-surface);
+}
+
+.auto-card[hidden] { display: none; }
+.auto-card h3 { margin: 0.25rem 0 0.75rem; font-family: var(--font-display); font-size: 1.375rem; color: var(--color-ink); }
+.auto-task, .auto-measure { margin: 0 0 1rem; color: var(--color-text); }
+
+.auto-demo {
+  display: inline-block;
+  margin: 0;
+  padding: 0.15rem 0.5rem;
+  border: 1px dashed var(--color-border-glow);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.auto-steps { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: 0.5rem; counter-reset: step; }
+
+.auto-steps li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  color: var(--color-ink);
+}
+
+.auto-steps li.is-person { border-color: var(--color-accent-fill); background: var(--color-accent-dim); }
+
+.auto-who {
+  min-width: 6.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.is-person .auto-who { color: var(--color-accent); }
+
+.auto-process { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 1rem; }
+
+@media (min-width: 768px) { .auto-process { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) { .auto-process { grid-template-columns: repeat(4, 1fr); } }
+
+.auto-faq { display: grid; gap: 0.5rem; }
+
+.auto-faq details {
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  padding: 0 1rem;
+  background: var(--color-surface);
+}
+
+.auto-faq summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.auto-faq details p { margin: 0 0 1rem; color: var(--color-text); }
+.auto-cta { margin-top: 3rem; }
+
+@media (max-width: 640px) {
+  .auto-steps li { grid-template-columns: 1fr; gap: 0.25rem; }
+  .auto-who { min-width: 0; }
+  .auto-actions .btn { width: 100%; justify-content: center; }
+}

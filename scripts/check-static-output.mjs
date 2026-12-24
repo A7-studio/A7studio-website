@@ -165,7 +165,7 @@ for (const item of workItems) {
 
 // Every story must be prerendered and listed in the sitemap (AC-5, AC-6)
 const sitemap = await readFile(new URL('../dist/client/sitemap.xml', import.meta.url), 'utf8')
-for (const loc of ['', '/work', '/experience', ...workItems.filter((item) => item.story).map((item) => `/work/${item.id}`)]) {
+for (const loc of ['', '/work', '/experience', '/automations', ...workItems.filter((item) => item.story).map((item) => `/work/${item.id}`)]) {
   assert.ok(sitemap.includes(`<loc>https://a7studio.dev${loc}`), `Sitemap is missing ${loc || '/'}`)
 }
 assert.deepEqual(
@@ -231,12 +231,21 @@ if (labModule.publishedEntries.length === 0) {
 
 // Offer proof links must point at real pages (AC-8)
 const { offers } = await import('../src/content/offers.ts')
-const knownPaths = new Set(['', '/work', '/lab', ...workItems.filter((item) => item.story).map((item) => `/work/${item.id}`), ...labModule.entries.map((entry) => labModule.entryHref(entry))])
+const knownPaths = new Set(['', '/work', '/lab', '/experience', '/automations', ...workItems.filter((item) => item.story).map((item) => `/work/${item.id}`), ...labModule.entries.map((entry) => labModule.entryHref(entry))])
 for (const offer of offers) {
   assert.ok(offer.proof.length > 0, `Offer ${offer.id} has no proof link`)
   for (const proof of offer.proof) {
     assert.ok(knownPaths.has(proof.href), `Offer ${offer.id} links to a page that does not exist: ${proof.href}`)
   }
+}
+
+// Automations page (spec 0020): demos only, no invented proof
+const automationsHtml = await readFile(new URL('../dist/client/automations/index.html', import.meta.url), 'utf8')
+assert.match(automationsHtml, /rel="canonical" href="https:\/\/a7studio\.dev\/automations"/, 'Missing canonical for /automations')
+assert.match(automationsHtml, /made-up data/, 'The automation examples must say they are demos')
+const automationsText = automationsHtml.replace(/<[^>]+>/g, ' ')
+for (const banned of [/\$\s?\d|\bKES\s?\d|USD\s?\d/, /\b\d+\s?%/, /\b\d+x\b/i, /\b(?:saved|saves|save you)\s+(?:you\s+)?\d/i, /testimonial|\bclients?\s+(?:say|rated)|\d\/5|\d+\+ (?:companies|clients)/i, /\bwe (?:build|design|deliver|help|ship)\b/i, /AI (?:expert|specialist|guru)/i]) {
+  assert.ok(!banned.test(automationsText), `The automations page makes a claim it cannot back: ${banned}`)
 }
 
 // Image budget (AC-9): WebP or AVIF, at most 200 KB

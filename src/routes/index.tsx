@@ -97,6 +97,7 @@ const IDEA_BRIEF =
 const inquiryTopics = [
   { id: 'ai-app', label: '🤖 AI-powered app', subject: 'AI-powered%20app%20idea', body: IDEA_BRIEF },
   { id: 'add-ai', label: '✨ Add AI to my product', subject: 'Add%20AI%20to%20my%20product', body: IDEA_BRIEF },
+  { id: 'automation', label: '⚙️ Business automation', subject: 'Business%20automation%20call', body: IDEA_BRIEF },
   { id: 'mobile', label: '📱 Mobile or payments app', subject: 'Mobile%20or%20payments%20app', body: IDEA_BRIEF },
   { id: 'role', label: '💼 Hiring', subject: 'Engineering%20role', body: "Hi%20Samuel%2C%0A%0AI'm%20reaching%20out%20about%20a%20role%3A%20" },
   { id: 'other', label: '💬 Something else', subject: 'Hello%20Samuel', body: 'Hi%20Samuel%2C%0A%0A' },
@@ -629,6 +630,7 @@ function HomePage() {
 
           <div className="footer-right">
             <span>© 2026 A7Studio</span>
+            <Link to="/automations">Automations</Link>
             <a href="#home">Back to Top ↑</a>
           </div>
         </div>
