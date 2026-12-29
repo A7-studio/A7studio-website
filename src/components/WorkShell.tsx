@@ -84,6 +84,7 @@ export function WorkShell({ children }: { children: ReactNode }) {
           </div>
           <div className="footer-right">
             <span>© 2026 A7Studio</span>
+            <Link to="/automations">Automations</Link>
             <Link to="/work">All work</Link>
           </div>
         </div>

@@ -157,6 +157,12 @@ Light by day and dark by night on the visitor's own clock.
 - [x] Build it · code in `src/content/theme.ts`, `src/components/useTheme.ts`
 - [x] Verify it: boundary hours, time zones, toggle
 
+### 22. Business automations page · done
+A page for small business owners: automate the slowest repeated task, with a person approving. Demos only, no invented proof.
+- [x] Design it (spec): [0020](../specs/0020-automations-page.md)
+- [x] Build it · code in `src/routes/automations.tsx`, `src/content/automations.ts`
+- [x] Verify it: `check:static`, 320 to 1280 pixels, keyboard, contrast in both themes
+
 ## Journey 3: Receive and review leads
 
 ### 6. Lead capture and private lead dashboard · needs a decision · Beta

@@ -15,10 +15,10 @@ export interface Offer {
   /** Catalog filters this card appears under (spec 0010). */
   kinds: OfferKind[]
   /** Honest status of the proof: shipped work, or a product still being built. */
-  status: 'Shipped' | 'Building'
+  status: 'Shipped' | 'Building' | 'Demo'
 }
 
-export type OfferKind = 'ai' | 'saas' | 'mobile' | 'payments' | 'web'
+export type OfferKind = 'ai' | 'saas' | 'mobile' | 'payments' | 'web' | 'automation'
 
 export const offerFilters: { id: OfferKind | 'all'; label: string }[] = [
   { id: 'all', label: 'All' },
@@ -27,6 +27,7 @@ export const offerFilters: { id: OfferKind | 'all'; label: string }[] = [
   { id: 'mobile', label: 'Mobile' },
   { id: 'payments', label: 'Payments' },
   { id: 'web', label: 'Web' },
+  { id: 'automation', label: 'Automation' },
 ]
 
 /** For recruiters: shown lower on the page, next to the experience timeline. */
@@ -101,6 +102,20 @@ export const offers: Offer[] = [
     proof: [
       { label: 'Alvin', href: '/work/alvin' },
       { label: 'Chupachap', href: '/work/chupachap' },
+    ],
+  },
+  {
+    id: 'automation',
+    kinds: ['automation', 'payments'],
+    status: 'Demo',
+    title: 'Business automations',
+    lines: [
+      'Take a slow, repeated task off your team: matching M-PESA payments, reading invoices, sorting customer messages. A person approves before anything is sent or paid.',
+      'The examples are demos with made-up data, and the first call is free.',
+    ],
+    proof: [
+      { label: 'See the examples', href: '/automations' },
+      { label: 'Boya', href: '/work/boya' },
     ],
   },
 ]
