@@ -19,7 +19,7 @@ export function LabCover({ entry, priority = false }: { entry: LabEntry; priorit
   const shown = visibleLabImage(entry, entry.cover)
   if (shown) {
     return (
-      <div className="work-cover">
+      <div className="work-cover" style={{ aspectRatio: `${shown.width} / ${shown.height}` }}>
         <img
           src={shown.src}
           alt={shown.alt}
