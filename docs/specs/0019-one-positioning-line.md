@@ -22,3 +22,7 @@ Samuel narrowed the claims to what they can defend in an interview, matching the
 ## Amendment, 2026-12-15: Jobmigo is live
 
 Jobmigo launched at https://usejobmigo.com. The Lab entry is now "Live" with an "Open jobmigo" button, a fresh screenshot of the live homepage (a made-up sample job only), and features taken from the live page. The home case study shows that screenshot instead of the drawn panel and is titled "What I built." The hero intro says "I also built and launched Jobmigo". Pricing, user numbers and results are deliberately not claimed.
+
+## Amendment, 2027-01-02: new Jobmigo landing page
+
+Jobmigo's landing page changed ("Pick a job. Get the CV written for it", a sample job picker and a live board of open jobs). The Lab entry has a new screenshot (hero only, a made-up CV), four features taken from the new page, an updated status line and a build log entry. Covers now keep the image's own shape so screenshots are not cropped. The live job count and other companies' job listings are deliberately not shown.
